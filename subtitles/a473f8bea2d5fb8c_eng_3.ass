@@ -1,0 +1,347 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.66,0:00:15.21,Default,,0,0,0,,- [Japanese rock theme music playing]\N- [lyrics in Japanese]
+Dialogue: 0,0:01:27.82,0:01:30.82,Default,,0,0,0,,[in English] ♪ {\i1}Don't be, be, be afraid {\i0}♪
+Dialogue: 0,0:01:31.45,0:01:35.58,Default,,0,0,0,,{\i1}♪ Don't be, be, be, be, be afraid ♪{\i0}
+Dialogue: 0,0:01:35.66,0:01:41.04,Default,,0,0,0,,BAKI-DOU: THE INVINCIBLE SAMURAI
+Dialogue: 0,0:01:48.17,0:01:49.26,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:01:49.34,0:01:50.55,Default,,0,0,0,,[Baki] What, no warm up?
+Dialogue: 0,0:01:51.34,0:01:52.17,Default,,0,0,0,,[Retsu] Hmm?
+Dialogue: 0,0:01:52.26,0:01:54.26,Default,,0,0,0,,I guess you are a martial artist.
+Dialogue: 0,0:01:54.34,0:01:55.17,Default,,0,0,0,,Baki.
+Dialogue: 0,0:01:55.26,0:01:57.26,Default,,0,0,0,,Didn't expect you here.
+Dialogue: 0,0:01:57.76,0:02:01.26,Default,,0,0,0,,From what I can tell,\Nthat jacket looks pretty heavy.
+Dialogue: 0,0:02:01.35,0:02:02.18,Default,,0,0,0,,And?
+Dialogue: 0,0:02:02.81,0:02:04.77,Default,,0,0,0,,Guess that means you're all loaded up.
+Dialogue: 0,0:02:05.27,0:02:07.52,Default,,0,0,0,,As would be required for this battle.
+Dialogue: 0,0:02:08.02,0:02:11.44,Default,,0,0,0,,[chuckling] That is so you.\NI'd expect nothing less.
+Dialogue: 0,0:02:11.53,0:02:13.78,Default,,0,0,0,,It's "so me"? How's that?
+Dialogue: 0,0:02:14.95,0:02:15.95,Default,,0,0,0,,You like it fair.
+Dialogue: 0,0:02:16.78,0:02:18.45,Default,,0,0,0,,{\i1}You're pitted against a samurai,{\i0}
+Dialogue: 0,0:02:18.53,0:02:21.70,Default,,0,0,0,,{\i1}so you think it's only fair{\i0}\N{\i1}if both the fighters are armed.{\i0}
+Dialogue: 0,0:02:22.29,0:02:25.59,Default,,0,0,0,,That mindset is just\Nso predictably you, Retsu.
+Dialogue: 0,0:02:26.83,0:02:28.21,Default,,0,0,0,,I'm a little jealous.
+Dialogue: 0,0:02:28.29,0:02:31.04,Default,,0,0,0,,Can't say I'd do the same in your place.
+Dialogue: 0,0:02:31.88,0:02:34.47,Default,,0,0,0,,Putting yourself\Nat a potential disadvantage?
+Dialogue: 0,0:02:35.13,0:02:36.21,Default,,0,0,0,,It's impressive.
+Dialogue: 0,0:02:37.30,0:02:39.22,Default,,0,0,0,,It's almost time to begin.
+Dialogue: 0,0:02:39.31,0:02:40.31,Default,,0,0,0,,Right.
+Dialogue: 0,0:02:40.81,0:02:43.73,Default,,0,0,0,,I know I'm probably overstepping here…
+Dialogue: 0,0:02:44.44,0:02:47.48,Default,,0,0,0,,{\an8}You do know how dangerous he is\Nwithout a sword, right?
+Dialogue: 0,0:02:48.06,0:02:51.23,Default,,0,0,0,,I'm aware.\NWe fought unarmed three days ago.
+Dialogue: 0,0:02:51.32,0:02:52.82,Default,,0,0,0,,[tense music playing]
+Dialogue: 0,0:02:53.94,0:02:56.74,Default,,0,0,0,,[Retsu] {\i1}Musashi Miyamoto{\i0}\N{\i1}without his sword.{\i0}
+Dialogue: 0,0:02:57.53,0:03:00.03,Default,,0,0,0,,{\i1}I'd wager we were pretty evenly matched.{\i0}
+Dialogue: 0,0:03:00.53,0:03:01.74,Default,,0,0,0,,{\i1}Or close.{\i0}
+Dialogue: 0,0:03:01.83,0:03:03.75,Default,,0,0,0,,{\i1}He might have been a little stronger.{\i0}
+Dialogue: 0,0:03:03.83,0:03:05.50,Default,,0,0,0,,[crowd cheering in distance]
+Dialogue: 0,0:03:12.88,0:03:13.76,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:03:13.84,0:03:15.22,Default,,0,0,0,,Unbelievable.
+Dialogue: 0,0:03:15.72,0:03:18.47,Default,,0,0,0,,You're about to go head-to-head\Nin a death match.
+Dialogue: 0,0:03:18.55,0:03:21.26,Default,,0,0,0,,Most people would be absolutely terrified.
+Dialogue: 0,0:03:21.35,0:03:26.02,Default,,0,0,0,,But in your case, why,\NI would say you're looking forward to it.
+Dialogue: 0,0:03:26.60,0:03:28.52,Default,,0,0,0,,Looking forward? Yes.
+Dialogue: 0,0:03:29.40,0:03:30.90,Default,,0,0,0,,It's been so long.
+Dialogue: 0,0:03:31.61,0:03:33.28,Default,,0,0,0,,I should be calm and measured.
+Dialogue: 0,0:03:33.36,0:03:35.03,Default,,0,0,0,,I can't contain it.
+Dialogue: 0,0:03:35.86,0:03:37.78,Default,,0,0,0,,I'm brimming with excitement.
+Dialogue: 0,0:03:37.86,0:03:39.53,Default,,0,0,0,,There's nothing else in the world
+Dialogue: 0,0:03:39.62,0:03:43.29,Default,,0,0,0,,that livens my spirit\Nlike the joy of clashing blades.
+Dialogue: 0,0:03:43.37,0:03:45.79,Default,,0,0,0,,- [man 1] Whoa! Is that really him?!\N- [man 2] There he is!
+Dialogue: 0,0:03:45.87,0:03:48.87,Default,,0,0,0,,- [man 3] That's Musashi Miyamoto!\N- [man 4] He does look like the real deal!
+Dialogue: 0,0:03:48.96,0:03:50.54,Default,,0,0,0,,[man 6] Look at his face! So intense!
+Dialogue: 0,0:03:50.63,0:03:52.47,Default,,0,0,0,,[man 7] He really looks like\Na seasoned warrior!
+Dialogue: 0,0:03:52.54,0:03:53.71,Default,,0,0,0,,[man 8] The guy from the news!
+Dialogue: 0,0:03:53.80,0:03:56.05,Default,,0,0,0,,[woman 1] He really does\Nlook like Musashi!
+Dialogue: 0,0:03:56.13,0:03:58.30,Default,,0,0,0,,[man 9] He's gonna cut him down,\Nlike in samurai movies!
+Dialogue: 0,0:03:58.38,0:04:02.26,Default,,0,0,0,,- [man 10] Is he Musashi without his sword?\N- [man 11] Damn, he looks so badass!
+Dialogue: 0,0:04:03.64,0:04:06.56,Default,,0,0,0,,[Shibukawa] {\i1}You can really tell{\i0}\N{\i1}just by looking at him{\i0}
+Dialogue: 0,0:04:07.14,0:04:09.48,Default,,0,0,0,,{\i1}that he is the real Musashi.{\i0}
+Dialogue: 0,0:04:10.81,0:04:12.06,Default,,0,0,0,,[crowd gasping excitedly]
+Dialogue: 0,0:04:12.65,0:04:15.57,Default,,0,0,0,,- [man 12] Let's go, Retsu!\N- [man 13] Look, look, there he is!
+Dialogue: 0,0:04:15.65,0:04:19.07,Default,,0,0,0,,- [man 13] Retsu, be careful. You got this!\N- [man 14] Are they really gonna fight?
+Dialogue: 0,0:04:19.15,0:04:21.15,Default,,0,0,0,,- [man 15] Let's go!\N- [woman 2] Don't do it, Retsu!
+Dialogue: 0,0:04:21.24,0:04:23.91,Default,,0,0,0,,- [man 16] Take him down, Retsu!\N- [man 17] Show him what you've got!
+Dialogue: 0,0:04:25.66,0:04:26.74,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:04:34.17,0:04:38.93,Default,,0,0,0,,Gentlemen, this evening's match\Nwill be held under special rules.
+Dialogue: 0,0:04:39.01,0:04:42.31,Default,,0,0,0,,All the weapons presented here\Nare permissible for the fight.
+Dialogue: 0,0:04:42.39,0:04:46.10,Default,,0,0,0,,Additionally, the participants may also\Nuse weapons they brought with them.
+Dialogue: 0,0:04:46.18,0:04:50.10,Default,,0,0,0,,Only one thing is forbidden,\Nthe use of firearms.
+Dialogue: 0,0:04:50.19,0:04:51.98,Default,,0,0,0,,[shocked murmuring]
+Dialogue: 0,0:04:54.19,0:04:56.61,Default,,0,0,0,,- [referee] To your positions.\N- [footsteps padding]
+Dialogue: 0,0:05:02.66,0:05:03.62,Default,,0,0,0,,Retsu,
+Dialogue: 0,0:05:04.24,0:05:05.87,Default,,0,0,0,,you're ready for this.
+Dialogue: 0,0:05:05.95,0:05:06.95,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:05:08.70,0:05:10.62,Default,,0,0,0,,Stay focused, Retsu!
+Dialogue: 0,0:05:15.71,0:05:16.88,Default,,0,0,0,,Let the fight begin!
+Dialogue: 0,0:05:17.55,0:05:18.38,Default,,0,0,0,,[referee grunts]
+Dialogue: 0,0:05:20.47,0:05:23.77,Default,,0,0,0,,[narrator] {\i1}Suddenly, the stands fell{\i0}\N{\i1}into an eerie silence.{\i0}
+Dialogue: 0,0:05:23.84,0:05:26.89,Default,,0,0,0,,{\i1}There were no cheers,{\i0}\N{\i1}not even a nervous murmur.{\i0}
+Dialogue: 0,0:05:26.97,0:05:31.10,Default,,0,0,0,,{\i1}They had all realized in that moment{\i0}\N{\i1}what they were about to witness.{\i0}
+Dialogue: 0,0:05:31.19,0:05:33.40,Default,,0,0,0,,{\i1}A brutal fight to the death.{\i0}
+Dialogue: 0,0:05:34.98,0:05:36.36,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:05:36.98,0:05:40.23,Default,,0,0,0,,And there it is. The battle has begun.
+Dialogue: 0,0:05:41.45,0:05:43.74,Default,,0,0,0,,[narrator] {\i1}When the tense silence{\i0}\N{\i1}was finally broken,{\i0}
+Dialogue: 0,0:05:43.82,0:05:46.11,Default,,0,0,0,,{\i1}it was, of course, Musashi who spoke.{\i0}
+Dialogue: 0,0:05:46.70,0:05:48.16,Default,,0,0,0,,All right, then.
+Dialogue: 0,0:05:49.83,0:05:51.83,Default,,0,0,0,,I see no point in dragging this out,
+Dialogue: 0,0:05:51.91,0:05:54.66,Default,,0,0,0,,so let's get it over with\Nas quickly as possible.
+Dialogue: 0,0:05:56.92,0:05:58.17,Default,,0,0,0,,[Retsu grunts]
+Dialogue: 0,0:05:58.75,0:05:59.75,Default,,0,0,0,,{\an8}Are those knives?
+Dialogue: 0,0:05:59.84,0:06:00.67,Default,,0,0,0,,{\an8}{\i1}Shuriken?{\i0}
+Dialogue: 0,0:06:00.76,0:06:02.68,Default,,0,0,0,,[unsettling music playing]
+Dialogue: 0,0:06:07.18,0:06:08.52,Default,,0,0,0,,[Retsu grunts]
+Dialogue: 0,0:06:14.27,0:06:16.19,Default,,0,0,0,,It went right through him!
+Dialogue: 0,0:06:16.27,0:06:19.98,Default,,0,0,0,,He's so fast!\NHe's even leaving after-images.
+Dialogue: 0,0:06:20.48,0:06:23.19,Default,,0,0,0,,I expected nothing less\Nfrom the likes of him.
+Dialogue: 0,0:06:25.03,0:06:26.45,Default,,0,0,0,,[Retsu grunts]
+Dialogue: 0,0:06:31.79,0:06:33.96,Default,,0,0,0,,{\i1}- {\i0}[Baki] {\i1}He's ambidextrous?!{\i0}\N- [Katsumi gasps]
+Dialogue: 0,0:06:35.12,0:06:35.95,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:36.04,0:06:37.46,Default,,0,0,0,,[man 17] {\i1}Whoa! No way!{\i0}
+Dialogue: 0,0:06:41.17,0:06:43.09,Default,,0,0,0,,What?! Did he catch it?
+Dialogue: 0,0:06:54.18,0:06:55.35,Default,,0,0,0,,[uneasy music playing]
+Dialogue: 0,0:07:05.70,0:07:09.12,Default,,0,0,0,,[narrator] {\i1}The audience was stunned{\i0}\N{\i1}and speechless.{\i0}
+Dialogue: 0,0:07:09.91,0:07:13.41,Default,,0,0,0,,{\i1}On television, in movies,{\i0}\N{\i1}and in comic books,{\i0}
+Dialogue: 0,0:07:13.50,0:07:17.13,Default,,0,0,0,,{\i1}everyone has seen and knows{\i0}\N{\i1}the ninja projectile, the {\i0}shuriken.
+Dialogue: 0,0:07:17.75,0:07:22.21,Default,,0,0,0,,{\i1}Light in weight, but deadly in force,{\i0}\N{\i1}powerful enough to pierce a frying pan!{\i0}
+Dialogue: 0,0:07:23.34,0:07:26.14,Default,,0,0,0,,{\i1}Retsu hurled several{\i0}\N{\i1}of these deadly spikes{\i0}
+Dialogue: 0,0:07:26.72,0:07:28.89,Default,,0,0,0,,{\i1}at human flesh with full force!{\i0}
+Dialogue: 0,0:07:29.76,0:07:30.93,Default,,0,0,0,,{\i1}But Musashi{\i0}
+Dialogue: 0,0:07:31.97,0:07:34.26,Default,,0,0,0,,{\i1}dodged, sidestepped,{\i0}
+Dialogue: 0,0:07:34.85,0:07:37.64,Default,,0,0,0,,{\i1}even caught them with his bare hands!{\i0}
+Dialogue: 0,0:07:38.94,0:07:40.07,Default,,0,0,0,,{\i1}And then,{\i0}
+Dialogue: 0,0:07:41.40,0:07:43.24,Default,,0,0,0,,{\i1}he cut one in half!{\i0}
+Dialogue: 0,0:07:44.99,0:07:46.91,Default,,0,0,0,,{\i1}Something thought impossible.{\i0}
+Dialogue: 0,0:07:47.53,0:07:49.91,Default,,0,0,0,,{\i1}The spectators watched with bated breath,{\i0}
+Dialogue: 0,0:07:49.99,0:07:51.70,Default,,0,0,0,,{\i1}unable to cheer,{\i0}
+Dialogue: 0,0:07:52.37,0:07:54.00,Default,,0,0,0,,{\i1}unable to react,{\i0}
+Dialogue: 0,0:07:54.95,0:07:58.16,Default,,0,0,0,,{\i1}but it was less the spectacle{\i0}\N{\i1}of his skills that awed them.{\i0}
+Dialogue: 0,0:07:58.25,0:08:01.67,Default,,0,0,0,,{\i1}What took their breath away{\i0}\N{\i1}was the inescapable fact,{\i0}
+Dialogue: 0,0:08:01.75,0:08:05.17,Default,,0,0,0,,{\i1}the reality that they all saw{\i0}\N{\i1}before them now.{\i0}
+Dialogue: 0,0:08:05.96,0:08:09.26,Default,,0,0,0,,{\i1}This man was the real Musashi Miyamoto.{\i0}
+Dialogue: 0,0:08:09.76,0:08:12.43,Default,,0,0,0,,Why would he sheathe his sword now?
+Dialogue: 0,0:08:12.51,0:08:14.43,Default,,0,0,0,,[dramatic music beat]
+Dialogue: 0,0:08:16.64,0:08:18.10,Default,,0,0,0,,He used them all!
+Dialogue: 0,0:08:18.19,0:08:19.94,Default,,0,0,0,,He doesn't have any left to throw!
+Dialogue: 0,0:08:21.36,0:08:22.49,Default,,0,0,0,,[Retsu grunts]
+Dialogue: 0,0:08:24.02,0:08:25.44,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:08:29.95,0:08:31.95,Default,,0,0,0,,[menacing music building]
+Dialogue: 0,0:08:35.83,0:08:37.29,Default,,0,0,0,,[Retsu roaring]
+Dialogue: 0,0:08:37.79,0:08:39.21,Default,,0,0,0,,[clothes whipping air]
+Dialogue: 0,0:08:41.04,0:08:42.33,Default,,0,0,0,,[man 18] Incredible!
+Dialogue: 0,0:08:42.42,0:08:44.80,Default,,0,0,0,,[man 19] It's like he's taunting the bull!
+Dialogue: 0,0:08:44.88,0:08:46.22,Default,,0,0,0,,He's using it like a cape.
+Dialogue: 0,0:08:47.51,0:08:49.22,Default,,0,0,0,,{\an8}That's not all it is.
+Dialogue: 0,0:08:49.30,0:08:50.59,Default,,0,0,0,,[Retsu grunts menacingly]
+Dialogue: 0,0:08:54.30,0:08:56.72,Default,,0,0,0,,- [Kaku] Huh?\N- [Baki] Uh…?
+Dialogue: 0,0:09:00.73,0:09:03.19,Default,,0,0,0,,{\an8}Are those nails and teeth?\NThey're stuck in his face!
+Dialogue: 0,0:09:03.27,0:09:04.48,Default,,0,0,0,,{\an8}It's almost like buckshot!
+Dialogue: 0,0:09:04.57,0:09:05.65,Default,,0,0,0,,[Retsu grunting]
+Dialogue: 0,0:09:13.82,0:09:15.24,Default,,0,0,0,,[squelching]
+Dialogue: 0,0:09:21.96,0:09:23.96,Default,,0,0,0,,[shocked gasping, murmuring]
+Dialogue: 0,0:09:26.09,0:09:27.13,Default,,0,0,0,,[Musashi] {\i1}Hmm.{\i0}
+Dialogue: 0,0:09:27.71,0:09:30.13,Default,,0,0,0,,[Shibukawa] {\i1}He… he didn't even blink!{\i0}
+Dialogue: 0,0:09:30.72,0:09:35.22,Default,,0,0,0,,[Baki] {\i1}He took a direct hit to his eye,{\i0}\N{\i1}and he didn't flinch at all!{\i0}
+Dialogue: 0,0:09:35.72,0:09:37.14,Default,,0,0,0,,[Musashi grunting]
+Dialogue: 0,0:09:40.06,0:09:40.89,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:09:41.60,0:09:43.77,Default,,0,0,0,,Is the Sea King really a child?
+Dialogue: 0,0:09:44.73,0:09:47.73,Default,,0,0,0,,First {\i1}shurikens, {\i0}and now dirt and pebbles.
+Dialogue: 0,0:09:47.82,0:09:49.95,Default,,0,0,0,,So far, you've only used projectiles.
+Dialogue: 0,0:09:50.03,0:09:52.91,Default,,0,0,0,,It's almost as if you're afraid\Nto get any closer.
+Dialogue: 0,0:09:52.99,0:09:54.53,Default,,0,0,0,,[cape whipping air]
+Dialogue: 0,0:09:55.49,0:09:58.91,Default,,0,0,0,,[Katsumi gasps nervously]\N{\i1}Just keep at it. Come on, Retsu.{\i0}
+Dialogue: 0,0:09:58.99,0:10:02.87,Default,,0,0,0,,Once you run out of things to throw,\Nwhat will you hit me with then?
+Dialogue: 0,0:10:02.96,0:10:04.13,Default,,0,0,0,,Some of your spit?
+Dialogue: 0,0:10:04.75,0:10:06.17,Default,,0,0,0,,[cape whipping air]
+Dialogue: 0,0:10:06.25,0:10:08.17,Default,,0,0,0,,- [dramatic music sting]\N- [Retsu grunts softly]
+Dialogue: 0,0:10:09.25,0:10:11.17,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:10:13.01,0:10:14.01,Default,,0,0,0,,[Retsu roars]
+Dialogue: 0,0:10:15.51,0:10:18.43,Default,,0,0,0,,[Musashi] {\i1}Look at that.{\i0}\N{\i1}It appears he doesn't have a plan.{\i0}
+Dialogue: 0,0:10:20.27,0:10:21.94,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:10:22.77,0:10:23.77,Default,,0,0,0,,[pained grunt]
+Dialogue: 0,0:10:24.52,0:10:25.94,Default,,0,0,0,,[pained moaning]
+Dialogue: 0,0:10:28.52,0:10:29.69,Default,,0,0,0,,The nine-section whip.
+Dialogue: 0,0:10:31.53,0:10:34.20,Default,,0,0,0,,A weapon from China. Of course!
+Dialogue: 0,0:10:34.28,0:10:36.49,Default,,0,0,0,,[ferocious shrieking]
+Dialogue: 0,0:10:37.03,0:10:38.53,Default,,0,0,0,,[chains rattling]
+Dialogue: 0,0:10:41.95,0:10:43.04,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:10:44.37,0:10:48.54,Default,,0,0,0,,- Musashi's been knocked to the ground.\N- He managed to floor him just like that.
+Dialogue: 0,0:10:48.63,0:10:52.05,Default,,0,0,0,,- [uneasy music playing]\N- [air whooshing as chains spin]
+Dialogue: 0,0:10:54.63,0:10:57.05,Default,,0,0,0,,- [woman 3] Whoa, he's bleeding!\N- [man 20] What is he doing now?
+Dialogue: 0,0:10:57.14,0:10:59.06,Default,,0,0,0,,[man 21] He's spinning it!\NListen to that sound!
+Dialogue: 0,0:11:02.27,0:11:03.65,Default,,0,0,0,,[grunts ferociously]
+Dialogue: 0,0:11:07.15,0:11:10.57,Default,,0,0,0,,[Motobe] {\i1}He retreated,{\i0}\N{\i1}but just by a few inches.{\i0}
+Dialogue: 0,0:11:10.65,0:11:11.86,Default,,0,0,0,,[Musashi] Hmm.
+Dialogue: 0,0:11:11.94,0:11:13.07,Default,,0,0,0,,[sighing] Hmm.
+Dialogue: 0,0:11:13.15,0:11:16.95,Default,,0,0,0,,{\i1}It's fast, but it's only the spearhead{\i0}\N{\i1}that's imperceptible.{\i0}
+Dialogue: 0,0:11:17.03,0:11:19.57,Default,,0,0,0,,{\i1}His arm movements, however, are smooth.{\i0}
+Dialogue: 0,0:11:19.66,0:11:22.33,Default,,0,0,0,,{\i1}I can track his pattern from there.{\i0}
+Dialogue: 0,0:11:23.04,0:11:24.63,Default,,0,0,0,,Look, he's smiling!
+Dialogue: 0,0:11:24.71,0:11:27.34,Default,,0,0,0,,The spearheads move too fast for the eye.
+Dialogue: 0,0:11:31.42,0:11:32.84,Default,,0,0,0,,- [shocked gasping]\N- Look at that!
+Dialogue: 0,0:11:32.92,0:11:34.84,Default,,0,0,0,,He's put down his sword?
+Dialogue: 0,0:11:34.92,0:11:36.84,Default,,0,0,0,,[air whooshing as chains spin]
+Dialogue: 0,0:11:39.47,0:11:40.35,Default,,0,0,0,,[Retsu] Hmm.
+Dialogue: 0,0:11:40.43,0:11:42.10,Default,,0,0,0,,[chains clinking]
+Dialogue: 0,0:11:46.35,0:11:47.85,Default,,0,0,0,,[Retsu grunts]
+Dialogue: 0,0:11:52.19,0:11:53.61,Default,,0,0,0,,Hmm? [grunts]
+Dialogue: 0,0:11:55.94,0:11:56.86,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:01.24,0:12:02.12,Default,,0,0,0,,Huh?
+Dialogue: 0,0:12:02.78,0:12:04.66,Default,,0,0,0,,[dramatic music sting]
+Dialogue: 0,0:12:05.70,0:12:07.37,Default,,0,0,0,,[shocked, awed gasping]
+Dialogue: 0,0:12:07.46,0:12:08.88,Default,,0,0,0,,[crowd murmuring]
+Dialogue: 0,0:12:10.71,0:12:11.84,Default,,0,0,0,,Huh!
+Dialogue: 0,0:12:14.96,0:12:16.13,Default,,0,0,0,,[Musashi] Hmm.
+Dialogue: 0,0:12:16.72,0:12:17.64,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:12:17.72,0:12:19.47,Default,,0,0,0,,Should swing well…
+Dialogue: 0,0:12:20.47,0:12:23.47,Default,,0,0,0,,Swinging well is one thing, but…
+Dialogue: 0,0:12:23.97,0:12:26.26,Default,,0,0,0,,[shocked murmuring]
+Dialogue: 0,0:12:26.98,0:12:29.07,Default,,0,0,0,,{\an8}…it's lacking in weight.
+Dialogue: 0,0:12:29.14,0:12:32.64,Default,,0,0,0,,{\an8}It's not enough.\NNowhere near enough to kill someone.
+Dialogue: 0,0:12:33.27,0:12:34.15,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:12:34.98,0:12:36.90,Default,,0,0,0,,It's poor-quality metal.
+Dialogue: 0,0:12:36.99,0:12:38.12,Default,,0,0,0,,[Retsu sighs]
+Dialogue: 0,0:12:39.49,0:12:42.16,Default,,0,0,0,,{\i1}Why? Why can't I move on him?{\i0}
+Dialogue: 0,0:12:42.24,0:12:45.66,Default,,0,0,0,,Man from the continent, Sea King Retsu.
+Dialogue: 0,0:12:46.50,0:12:48.59,Default,,0,0,0,,Come on, you brought a toy like this?
+Dialogue: 0,0:12:48.66,0:12:50.66,Default,,0,0,0,,You expected this to take me down?
+Dialogue: 0,0:12:51.29,0:12:53.21,Default,,0,0,0,,[Retsu] {\i1}Why am I frozen here?{\i0}
+Dialogue: 0,0:12:53.29,0:12:55.42,Default,,0,0,0,,{\i1}He was distracted by the whips.{\i0}
+Dialogue: 0,0:12:55.50,0:12:56.92,Default,,0,0,0,,{\i1}Why didn't I strike?{\i0}
+Dialogue: 0,0:12:58.01,0:13:00.26,Default,,0,0,0,,{\i1}I had so many chances!{\i0}
+Dialogue: 0,0:13:00.76,0:13:02.68,Default,,0,0,0,,{\i1}No, that's not true!{\i0}
+Dialogue: 0,0:13:02.76,0:13:04.18,Default,,0,0,0,,[Retsu shrieking]
+Dialogue: 0,0:13:05.97,0:13:08.26,Default,,0,0,0,,Don't start fooling yourself, Retsu.
+Dialogue: 0,0:13:08.77,0:13:10.23,Default,,0,0,0,,{\i1}Not even for a moment.{\i0}
+Dialogue: 0,0:13:10.77,0:13:12.44,Default,,0,0,0,,Now watch and learn.
+Dialogue: 0,0:13:12.52,0:13:15.94,Default,,0,0,0,,[Retsu] {\i1}There hasn't been an opening.{\i0}\N{\i1}Not even a sliver of one.{\i0}
+Dialogue: 0,0:13:16.02,0:13:18.94,Default,,0,0,0,,Let me show you how to swing.
+Dialogue: 0,0:13:21.53,0:13:22.78,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:13:23.28,0:13:24.99,Default,,0,0,0,,[uneasy music playing]
+Dialogue: 0,0:13:27.29,0:13:28.96,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:13:29.04,0:13:30.12,Default,,0,0,0,,[Kaku] Hmm?
+Dialogue: 0,0:13:30.79,0:13:32.92,Default,,0,0,0,,- [man 21] He's dual wielding!\N- [man 22] But with chains!
+Dialogue: 0,0:13:33.00,0:13:34.71,Default,,0,0,0,,[man 23] We get to see his legendary move!
+Dialogue: 0,0:13:39.30,0:13:41.26,Default,,0,0,0,,[Baki] {\i1}He's gonna do it again.{\i0}
+Dialogue: 0,0:13:41.88,0:13:43.80,Default,,0,0,0,,{\i1}Just like he did with the bamboo.{\i0}
+Dialogue: 0,0:13:44.80,0:13:46.22,Default,,0,0,0,,[Musashi grunts]
+Dialogue: 0,0:13:46.30,0:13:48.72,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:13:49.47,0:13:50.47,Default,,0,0,0,,[chains rattling]
+Dialogue: 0,0:13:51.18,0:13:52.47,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:13:52.56,0:13:54.48,Default,,0,0,0,,[menacing music playing]
+Dialogue: 0,0:13:54.56,0:13:56.23,Default,,0,0,0,,[Retsu gasps nervously]
+Dialogue: 0,0:13:56.31,0:13:57.85,Default,,0,0,0,,He broke them!!
+Dialogue: 0,0:13:57.94,0:13:59.23,Default,,0,0,0,,- With just a swing!\N- No!
+Dialogue: 0,0:13:59.32,0:14:02.16,Default,,0,0,0,,- [man 24] They didn't last one swing!\N- [man 25] They broke them so easily!
+Dialogue: 0,0:14:02.24,0:14:03.99,Default,,0,0,0,,[woman 3] He's like superhuman!
+Dialogue: 0,0:14:04.07,0:14:05.57,Default,,0,0,0,,You see.
+Dialogue: 0,0:14:05.66,0:14:07.00,Default,,0,0,0,,{\i1}Those weren't weapons.{\i0}
+Dialogue: 0,0:14:07.08,0:14:09.46,Default,,0,0,0,,[chuckling] Intolerable!
+Dialogue: 0,0:14:09.54,0:14:11.50,Default,,0,0,0,,That's what he's reduced them to?
+Dialogue: 0,0:14:11.58,0:14:13.50,Default,,0,0,0,,The nine-section whips?
+Dialogue: 0,0:14:13.58,0:14:16.00,Default,,0,0,0,,It's intolerable!
+Dialogue: 0,0:14:16.88,0:14:19.55,Default,,0,0,0,,{\i1}Those were the whips{\i0}\N{\i1}that Retsu has been training with{\i0}
+Dialogue: 0,0:14:19.63,0:14:20.63,Default,,0,0,0,,{\i1}since he was young.{\i0}
+Dialogue: 0,0:14:21.72,0:14:26.14,Default,,0,0,0,,{\i1}Not even shredded and bleeding hands{\i0}\N{\i1}would stop his grueling practice.{\i0}
+Dialogue: 0,0:14:26.22,0:14:30.14,Default,,0,0,0,,{\i1}He would disinfect the wounds with salt{\i0}\N{\i1}and get back to swinging.{\i0}
+Dialogue: 0,0:14:30.22,0:14:32.85,Default,,0,0,0,,While those kinds of wounds\Nwere to be expected
+Dialogue: 0,0:14:32.93,0:14:34.72,Default,,0,0,0,,of such rigorous conditioning,
+Dialogue: 0,0:14:35.90,0:14:40.65,Default,,0,0,0,,{\i1}I never once worried that the whips{\i0}\N{\i1}would not be able to withstand the force.{\i0}
+Dialogue: 0,0:14:41.23,0:14:42.65,Default,,0,0,0,,It's impossible!
+Dialogue: 0,0:14:42.74,0:14:45.12,Default,,0,0,0,,Hey, so-called Sea King!
+Dialogue: 0,0:14:46.57,0:14:48.24,Default,,0,0,0,,Why don't you give it a try?
+Dialogue: 0,0:14:52.00,0:14:56.34,Default,,0,0,0,,It's a pretty simple technique, really.\NYou just have to pull it out and swing.
+Dialogue: 0,0:14:56.83,0:14:58.42,Default,,0,0,0,,It's a samurai you're fighting.
+Dialogue: 0,0:14:59.13,0:15:00.17,Default,,0,0,0,,Maybe try a sword.
+Dialogue: 0,0:15:01.25,0:15:03.25,Default,,0,0,0,,[Retsu grunting]
+Dialogue: 0,0:15:03.34,0:15:05.72,Default,,0,0,0,,- [pained groaning]\N- [ferocious grunting]
+Dialogue: 0,0:15:06.34,0:15:07.67,Default,,0,0,0,,[pained groaning]
+Dialogue: 0,0:15:07.76,0:15:09.18,Default,,0,0,0,,[Retsu shrieking]
+Dialogue: 0,0:15:12.27,0:15:13.94,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:15:21.02,0:15:23.94,Default,,0,0,0,,It appears you're just as despicable\Nas the legends say.
+Dialogue: 0,0:15:26.03,0:15:28.53,Default,,0,0,0,,I am a master martial artist…
+Dialogue: 0,0:15:30.53,0:15:33.70,Default,,0,0,0,,and I will never let you\Napproach me unarmed again!
+Dialogue: 0,0:15:33.79,0:15:36.21,Default,,0,0,0,,[shocked gasps turn to cheers]
+Dialogue: 0,0:15:36.29,0:15:39.54,Default,,0,0,0,,- [man 26] So cool!\N- [man 27] Come on, Retsu. Finish him!
+Dialogue: 0,0:15:44.46,0:15:46.80,Default,,0,0,0,,You had a chance while I was down.
+Dialogue: 0,0:15:46.88,0:15:49.47,Default,,0,0,0,,That may have been\Nyour only opportunity to win.
+Dialogue: 0,0:15:49.55,0:15:51.97,Default,,0,0,0,,There won't be a second time.
+Dialogue: 0,0:15:53.31,0:15:57.06,Default,,0,0,0,,Sea King Retsu, you are already defeated!
+Dialogue: 0,0:15:57.14,0:15:57.98,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:58.06,0:15:59.98,Default,,0,0,0,,[shocked murmuring]
+Dialogue: 0,0:16:00.06,0:16:02.23,Default,,0,0,0,,- [laughter]\N- Did he really say it?!
+Dialogue: 0,0:16:02.32,0:16:04.61,Default,,0,0,0,,{\an8}That's so basic of him!
+Dialogue: 0,0:16:04.69,0:16:07.82,Default,,0,0,0,,{\an8}It's like a joke, you know!\N"Kojiro, you're already defeated!"
+Dialogue: 0,0:16:08.82,0:16:09.74,Default,,0,0,0,,Huh?
+Dialogue: 0,0:16:09.82,0:16:13.95,Default,,0,0,0,,April 13th\N17th year of the Keicho Era,
+Dialogue: 0,0:16:14.04,0:16:17.29,Default,,0,0,0,,on Ganryu Island, a historic duel\Nbetween two master swordsmen,
+Dialogue: 0,0:16:17.37,0:16:20.62,Default,,0,0,0,,Musashi Miyamoto and Kojiro Sasaki,\Nwas about to be held
+Dialogue: 0,0:16:20.71,0:16:23.96,Default,,0,0,0,,However, Musashi didn't show up\Nat the promised time
+Dialogue: 0,0:16:24.05,0:16:25.64,Default,,0,0,0,,Kojiro waited a long time
+Dialogue: 0,0:16:25.71,0:16:27.29,Default,,0,0,0,,When Musashi arrived late,
+Dialogue: 0,0:16:27.38,0:16:30.63,Default,,0,0,0,,Kojiro drew his sword\Nand threw away his scabbard
+Dialogue: 0,0:16:30.72,0:16:35.02,Default,,0,0,0,,That's when Musashi said these words
+Dialogue: 0,0:16:36.02,0:16:38.23,Default,,0,0,0,,[narrator] {\i1}Kojiro,{\i0}\N{\i1}you are already defeated.{\i0}
+Dialogue: 0,0:16:39.81,0:16:43.81,Default,,0,0,0,,{\i1}If Kojiro had intended to win,{\i0}\N{\i1}why would he discard his scabbard?{\i0}
+Dialogue: 0,0:16:44.48,0:16:45.86,Default,,0,0,0,,{\i1}As he had predicted,{\i0}
+Dialogue: 0,0:16:45.94,0:16:48.69,Default,,0,0,0,,{\i1}Musashi emerged{\i0}\N{\i1}as the victor of this duel.{\i0}
+Dialogue: 0,0:16:49.82,0:16:53.49,Default,,0,0,0,,{\i1}But that these words would be passed down{\i0}\N{\i1}to future generations?{\i0}
+Dialogue: 0,0:16:54.24,0:16:55.87,Default,,0,0,0,,{\i1}Of that, he was unaware.{\i0}
+Dialogue: 0,0:16:55.95,0:16:58.91,Default,,0,0,0,,Why does it seem like\Neveryone knows these words?
+Dialogue: 0,0:16:59.00,0:17:01.84,Default,,0,0,0,,Have they been passed down over the years?
+Dialogue: 0,0:17:01.92,0:17:04.42,Default,,0,0,0,,[Retsu clears throat] They're famous.\NVery famous.
+Dialogue: 0,0:17:08.92,0:17:13.34,Default,,0,0,0,,I've approached you,\Nand with no weapon, martial artist.
+Dialogue: 0,0:17:13.43,0:17:15.43,Default,,0,0,0,,- [tense music sting]\N- [Retsu grunts]
+Dialogue: 0,0:17:17.18,0:17:19.27,Default,,0,0,0,,{\i1}Musashi, as a kenpo master{\i0}…
+Dialogue: 0,0:17:19.89,0:17:21.35,Default,,0,0,0,,[Musashi growling angrily]
+Dialogue: 0,0:17:21.44,0:17:23.86,Default,,0,0,0,,{\i1}…I will not let you approach me unarmed!{\i0}
+Dialogue: 0,0:17:24.73,0:17:26.86,Default,,0,0,0,,{\i1}Maybe this time you'll finally understand{\i0}…
+Dialogue: 0,0:17:30.78,0:17:32.62,Default,,0,0,0,,{\i1}if I drive it into your skull!{\i0}
+Dialogue: 0,0:17:33.95,0:17:34.87,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:17:36.95,0:17:38.62,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:17:38.70,0:17:40.37,Default,,0,0,0,,[man 28] He picked him up!
+Dialogue: 0,0:17:40.46,0:17:42.13,Default,,0,0,0,,[man 29] With just one hand?!
+Dialogue: 0,0:17:42.75,0:17:43.88,Default,,0,0,0,,[Retsu] {\i1}I don't believe it!{\i0}
+Dialogue: 0,0:17:43.96,0:17:47.88,Default,,0,0,0,,Very impressive hit.\NYou got me right in the jaw!
+Dialogue: 0,0:17:50.63,0:17:52.38,Default,,0,0,0,,You're heavier than you look.
+Dialogue: 0,0:17:53.13,0:17:55.88,Default,,0,0,0,,[Retsu] {\i1}I weigh over 200 pounds!{\i0}\N{\i1}With one hand?!{\i0}
+Dialogue: 0,0:17:56.93,0:17:59.02,Default,,0,0,0,,But you are nimble, nonetheless.
+Dialogue: 0,0:17:59.10,0:18:00.64,Default,,0,0,0,,Your hair became a weapon,
+Dialogue: 0,0:18:02.60,0:18:05.65,Default,,0,0,0,,and you managed to kick me\Nfrom that distance.
+Dialogue: 0,0:18:05.73,0:18:09.15,Default,,0,0,0,,[Retsu] {\i1}No one has that kind{\i0}\N{\i1}of grip strength! Impossible!{\i0}
+Dialogue: 0,0:18:11.99,0:18:12.91,Default,,0,0,0,,[Retsu grunts]
+Dialogue: 0,0:18:13.49,0:18:14.49,Default,,0,0,0,,[shocked murmuring]
+Dialogue: 0,0:18:15.62,0:18:16.91,Default,,0,0,0,,He's controlling him!
+Dialogue: 0,0:18:16.99,0:18:19.41,Default,,0,0,0,,[man 30] He's toying\Nwith the Champion of the Fist!
+Dialogue: 0,0:18:20.08,0:18:21.50,Default,,0,0,0,,[Retsu grunting softly]
+Dialogue: 0,0:18:22.50,0:18:23.67,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:18:26.75,0:18:27.75,Default,,0,0,0,,[Baki gasps]
+Dialogue: 0,0:18:31.76,0:18:33.01,Default,,0,0,0,,[Musashi roars]
+Dialogue: 0,0:18:33.51,0:18:34.59,Default,,0,0,0,,[Retsu grunts loudly]
+Dialogue: 0,0:18:36.01,0:18:37.93,Default,,0,0,0,,[shocked gasping]
+Dialogue: 0,0:18:46.90,0:18:49.53,Default,,0,0,0,,[narrator] {\i1}Was this a declaration{\i0}\N{\i1}of a counterattack?{\i0}
+Dialogue: 0,0:18:49.61,0:18:52.70,Default,,0,0,0,,{\i1}Would he display the proud legacy{\i0}\N{\i1}of Chinese martial arts?{\i0}
+Dialogue: 0,0:18:53.53,0:18:56.28,Default,,0,0,0,,{\i1}Retsu stood before him,{\i0}\N{\i1}seemingly at the ready!{\i0}
+Dialogue: 0,0:18:57.57,0:18:59.45,Default,,0,0,0,,{\i1}But everyone in the audience,{\i0}
+Dialogue: 0,0:18:59.53,0:19:02.16,Default,,0,0,0,,{\i1}they were all thinking the same thing.{\i0}
+Dialogue: 0,0:19:03.33,0:19:05.58,Default,,0,0,0,,SEA KING RETSU
+Dialogue: 0,0:19:05.67,0:19:09.01,Default,,0,0,0,,IS ALREADY DEFEATED!!!
+Dialogue: 0,0:19:09.88,0:19:13.55,Default,,0,0,0,,- ["Mountain Top" by Novel Core playing]\N- [lyrics in Japanese]
+Dialogue: 0,0:20:22.24,0:20:23.41,Default,,0,0,0,,{\an8}[in English] ♪ {\i1}Yeah {\i0}♪
+Dialogue: 0,0:20:23.49,0:20:26.03,Default,,0,0,0,,{\an8}{\i1}♪ Yeah, yeah ♪{\i0}
+Dialogue: 0,0:20:26.62,0:20:28.75,Default,,0,0,0,,{\an8}{\i1}♪ I'm on the mountaintop, yeah {\i0}♪
+Dialogue: 0,0:20:29.58,0:20:32.04,Default,,0,0,0,,{\an8}{\i1}♪ Yeah, yeah ♪{\i0}
+Dialogue: 0,0:20:32.63,0:20:34.80,Default,,0,0,0,,{\an8}{\i1}♪ I'm on the mountaintop, yeah ♪{\i0}
+Dialogue: 0,0:20:37.17,0:20:38.30,Default,,0,0,0,,[music fades out]

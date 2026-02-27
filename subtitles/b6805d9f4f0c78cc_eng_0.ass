@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:16:10.12,0:16:14.21,Default,,0,0,0,,APRIL 13TH\N17TH YEAR OF THE KEICHO ERA
+Dialogue: 0,0:16:14.33,0:16:16.50,Default,,0,0,0,,ON GANRYU ISLAND\NA HISTORIC DUEL BETWEEN TWO MASTER SWORDSMEN
+Dialogue: 0,0:16:16.62,0:16:20.54,Default,,0,0,0,,MUSASHI MIYAMOTO AND KOJIRO SASAKI\NWAS ABOUT TO TAKE PLACE
+Dialogue: 0,0:16:20.67,0:16:23.92,Default,,0,0,0,,HOWEVER MASASHI DIDN'T SHOW UP\NAT THE PROMISED TIME
+Dialogue: 0,0:16:24.05,0:16:25.76,Default,,0,0,0,,KOJIRO WAITED FOR A LONG TIME
+Dialogue: 0,0:16:25.84,0:16:28.84,Default,,0,0,0,,WHEN MUSASHI FINALLY ARRIVED\NKOJIRO DREW HIS SWORD
+Dialogue: 0,0:16:28.93,0:16:32.27,Default,,0,0,0,,AND THREW AWAY HIS SCABBARD\NTHAT'S WHEN MUSASHI
+Dialogue: 0,0:16:32.35,0:16:34.69,Default,,0,0,0,,SAID THOSE WORDS
+Dialogue: 0,0:19:03.62,0:19:08.25,Default,,0,0,0,,SEA KING RETSU\NIS ALREADY DEFEATED

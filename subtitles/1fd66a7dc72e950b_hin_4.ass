@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:35.41,0:01:41.04,Default,,0,0,0,,BAKI-DOU
+Dialogue: 0,0:10:29.78,0:10:31.49,Default,,0,0,0,,NAU DHAARI CHAABUK
+Dialogue: 0,0:16:10.12,0:16:15.58,Default,,0,0,0,,13 APRIL, KEICHO YUG KA 17VAAN VARSH
+Dialogue: 0,0:16:15.75,0:16:18.67,Default,,0,0,0,,GANRYU DWEEP PAR\NEK AITIHASIK YUDDH HONE WALA THA,
+Dialogue: 0,0:16:18.79,0:16:22.67,Default,,0,0,0,,DO MAHAN TALWAARBAZON, MUSASHI MIYAMOTO\NAUR KOJIRO SASAKI KE BEECH
+Dialogue: 0,0:16:22.75,0:16:25.13,Default,,0,0,0,,HALANKI, MUSASHI SAMAY PAR\NNAHIN PAHUNCHE
+Dialogue: 0,0:16:25.26,0:16:27.01,Default,,0,0,0,,KOJIRO NE BAHUT INTEZAAR KIYA
+Dialogue: 0,0:16:27.13,0:16:30.84,Default,,0,0,0,,JAB MUSASHI AAKHIRKAAR PAHUNCHE\NKOJIRO NE APNI TALWAAR KHEENCHI
+Dialogue: 0,0:16:31.01,0:16:33.60,Default,,0,0,0,,AUR APNI MYAAN PHENK DI\NTABHI MUSASHI NE
+Dialogue: 0,0:16:33.76,0:16:34.85,Default,,0,0,0,,WOH SHABD KAHE
+Dialogue: 0,0:19:03.62,0:19:05.66,Default,,0,0,0,,KAIO RETSU TOH
+Dialogue: 0,0:19:05.75,0:19:07.75,Default,,0,0,0,,PEHLE HII HAAR CHUKA HAI!
